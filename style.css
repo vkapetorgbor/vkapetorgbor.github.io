@@ -216,6 +216,8 @@ h1.name{
   font-size: clamp(1.25rem, 2.1vw, 1.6rem); line-height: 1.5;
   color: var(--ink);
 }
+.bio{ margin: 0 0 14px; max-width: 40em; color: var(--body); }
+.bio:last-of-type{ margin-bottom: clamp(32px, 5vw, 52px); }
 .focus{
   list-style: none; margin: 0 0 clamp(32px, 5vw, 52px); padding: 0;
   display: flex; flex-wrap: wrap; gap: 8px;
